@@ -1,3 +1,5 @@
+
+![controllers _init_dps init_datatables 26-2024-05-10-175339](https://github.com/gamboamartin/direccion_postal/assets/99211671/5b6c9104-5a5e-4910-9698-4ff725bcf1b0)
 ## init_datatables
 
 Esta función se utiliza para inicializar un objeto que contiene la configuración para integrar la librería DataTables en una tabla de datos en una página web.
