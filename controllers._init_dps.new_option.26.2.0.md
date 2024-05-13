@@ -26,16 +26,15 @@ private function new_option(string $entidad_key, string $key_option, string $sec
 
 ### Explicación Detallada
 
-** Validación de parámetros:
+- Validación de parámetros:
 
-*** Se utiliza la función trim() para eliminar espacios en blanco alrededor de los valores de los parámetros $seccion, $entidad_key y $key_option.
-*** Se llama a la función valida_base para validar los parámetros. Esta función verifica si los parámetros proporcionados son válidos. Si la validación falla, se devuelve un arreglo con detalles del error.
-Generación de la nueva opción:
+- -  Se utiliza la función trim() para eliminar espacios en blanco alrededor de los valores de los parámetros $seccion, $entidad_key y $key_option.
+- - Se llama a la función valida_base para validar los parámetros. Esta función verifica si los parámetros proporcionados son válidos. Si la validación falla, se devuelve un arreglo con detalles del error.
+- Generación de la nueva opción:
 
-*** Si la validación de los parámetros es exitosa, se procede a generar la nueva opción.
-*** Se construye la cadena $data concatenando partes de los parámetros $seccion, $entidad_key y $key_option junto con algunas cadenas fijas.
-
-
+- - Si la validación de los parámetros es exitosa, se procede a generar la nueva opción.
+- - Se construye la cadena $data concatenando partes de los parámetros $seccion, $entidad_key y $key_option junto con algunas cadenas fijas.
+ 
 ### Ejemplos
 ```php
 $nueva_opcion = new_option($mi_entidad_key, $mi_key_option, $mi_seccion);
