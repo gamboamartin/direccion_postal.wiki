@@ -57,12 +57,25 @@ $resultado = valida_base($entidad_key, $key_option, $seccion);
 
 ### Código de la Función
 ```php
-final public function init_datatables(array $columns, array $filtro): stdClass
+private function valida_base(string $entidad_key, string $key_option, string $seccion): true|array
     {
-        $datatables = new stdClass();
-        $datatables->columns = $columns;
-        $datatables->filtro = $filtro;
+        $data_err = new stdClass();
+        $data_err->entidad_key = $entidad_key;
+        $data_err->key_option = $key_option;
+        $data_err->seccion = $seccion;
 
-        return $datatables;
+        $seccion = trim($seccion);
+        if($seccion === ''){
+            return $this->error->error(mensaje: 'Error seccion esta vacia', data: $data_err, es_final: true);
+        }
+        $entidad_key = trim($entidad_key);
+        if($entidad_key === ''){
+            return $this->error->error(mensaje: 'Error entidad_key esta vacia', data: $data_err, es_final: true);
+        }
+        $key_option = trim($key_option);
+        if($key_option === ''){
+            return $this->error->error(mensaje: 'Error key_option esta vacia', data: $data_err, es_final: true);
+        }
+        return true;
     }
 ```
